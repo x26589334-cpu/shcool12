@@ -279,13 +279,13 @@ function pageTemplate(region, grade, subject) {
 <header>
   <div class="nav">
     <a class="logo" href="/"><span class="logo-mark">성</span>성적오름</a>
-    <a class="nav-cta" href="tel:010-3951-0535">상담 신청 010-3951-0535</a>
+    <a class="nav-cta" href="/#apply">상담 신청</a>
   </div>
 </header>
 
 <div class="mobile-cta-bar">
-  <a class="mobile-cta-call" href="tel:010-3951-0535">☎ 전화</a>
-  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/sOXeVnpi" target="_blank" rel="noopener">💬 카톡</a>
+  <a class="mobile-cta-call" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅</a>
+  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카톡</a>
   <a class="mobile-cta-apply" href="/#apply">진단 신청</a>
 </div>
 
@@ -318,7 +318,7 @@ function pageTemplate(region, grade, subject) {
     <p>${esc(region.name)} ${esc(grade.label)}${esc(subject.label)}과외, 무료 학습 진단 상담으로 먼저 확인해보세요.</p>
     <div class="btns">
       <a class="btn-gold" href="/#apply">진단 신청</a>
-      <a class="btn-outline" href="tel:010-3951-0535">전화 상담</a>
+      <a class="btn-outline" href="https://open.kakao.com/o/svHm7W8b" data-chat>채팅 상담</a>
     </div>
   </div>
 
@@ -451,13 +451,13 @@ function districtPageTemplate(region, district, grade, subject) {
 <header>
   <div class="nav">
     <a class="logo" href="/"><span class="logo-mark">성</span>성적오름</a>
-    <a class="nav-cta" href="tel:010-3951-0535">상담 신청 010-3951-0535</a>
+    <a class="nav-cta" href="/#apply">상담 신청</a>
   </div>
 </header>
 
 <div class="mobile-cta-bar">
-  <a class="mobile-cta-call" href="tel:010-3951-0535">☎ 전화</a>
-  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/sOXeVnpi" target="_blank" rel="noopener">💬 카톡</a>
+  <a class="mobile-cta-call" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅</a>
+  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카톡</a>
   <a class="mobile-cta-apply" href="/#apply">진단 신청</a>
 </div>
 
@@ -491,7 +491,7 @@ function districtPageTemplate(region, district, grade, subject) {
     <p>${esc(region.name)} ${esc(district)} ${esc(grade.label)}${esc(subject.label)}과외, 무료 학습 진단 상담으로 먼저 확인해보세요.</p>
     <div class="btns">
       <a class="btn-gold" href="/#apply">진단 신청</a>
-      <a class="btn-outline" href="tel:010-3951-0535">전화 상담</a>
+      <a class="btn-outline" href="https://open.kakao.com/o/svHm7W8b" data-chat>채팅 상담</a>
     </div>
   </div>
 
@@ -620,13 +620,13 @@ function formatPageTemplate(region, format) {
 <header>
   <div class="nav">
     <a class="logo" href="/"><span class="logo-mark">성</span>성적오름</a>
-    <a class="nav-cta" href="tel:010-3951-0535">상담 신청 010-3951-0535</a>
+    <a class="nav-cta" href="/#apply">상담 신청</a>
   </div>
 </header>
 
 <div class="mobile-cta-bar">
-  <a class="mobile-cta-call" href="tel:010-3951-0535">☎ 전화</a>
-  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/sOXeVnpi" target="_blank" rel="noopener">💬 카톡</a>
+  <a class="mobile-cta-call" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅</a>
+  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카톡</a>
   <a class="mobile-cta-apply" href="/#apply">진단 신청</a>
 </div>
 
@@ -659,7 +659,7 @@ function formatPageTemplate(region, format) {
     <p>${esc(region.name)} ${esc(format.label)}, 무료 학습 진단 상담으로 먼저 확인해보세요.</p>
     <div class="btns">
       <a class="btn-gold" href="/#apply">진단 신청</a>
-      <a class="btn-outline" href="tel:010-3951-0535">전화 상담</a>
+      <a class="btn-outline" href="https://open.kakao.com/o/svHm7W8b" data-chat>채팅 상담</a>
     </div>
   </div>
 
@@ -785,13 +785,13 @@ function formatDistrictPageTemplate(region, district, format) {
 <header>
   <div class="nav">
     <a class="logo" href="/"><span class="logo-mark">성</span>성적오름</a>
-    <a class="nav-cta" href="tel:010-3951-0535">상담 신청 010-3951-0535</a>
+    <a class="nav-cta" href="/#apply">상담 신청</a>
   </div>
 </header>
 
 <div class="mobile-cta-bar">
-  <a class="mobile-cta-call" href="tel:010-3951-0535">☎ 전화</a>
-  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/sOXeVnpi" target="_blank" rel="noopener">💬 카톡</a>
+  <a class="mobile-cta-call" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅</a>
+  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카톡</a>
   <a class="mobile-cta-apply" href="/#apply">진단 신청</a>
 </div>
 
@@ -825,7 +825,7 @@ function formatDistrictPageTemplate(region, district, format) {
     <p>${esc(region.name)} ${esc(district)} ${esc(format.label)}, 무료 학습 진단 상담으로 먼저 확인해보세요.</p>
     <div class="btns">
       <a class="btn-gold" href="/#apply">진단 신청</a>
-      <a class="btn-outline" href="tel:010-3951-0535">전화 상담</a>
+      <a class="btn-outline" href="https://open.kakao.com/o/svHm7W8b" data-chat>채팅 상담</a>
     </div>
   </div>
 
@@ -916,13 +916,13 @@ function hubTemplate() {
 <header>
   <div class="nav">
     <a class="logo" href="/"><span class="logo-mark">성</span>성적오름</a>
-    <a class="nav-cta" href="tel:010-3951-0535">상담 신청 010-3951-0535</a>
+    <a class="nav-cta" href="/#apply">상담 신청</a>
   </div>
 </header>
 
 <div class="mobile-cta-bar">
-  <a class="mobile-cta-call" href="tel:010-3951-0535">☎ 전화</a>
-  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/sOXeVnpi" target="_blank" rel="noopener">💬 카톡</a>
+  <a class="mobile-cta-call" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅</a>
+  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카톡</a>
   <a class="mobile-cta-apply" href="/#apply">진단 신청</a>
 </div>
 

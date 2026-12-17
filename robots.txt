@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://shcool123.co.kr/sitemap.xml
 Sitemap: https://shcool123.co.kr/sitemap-courses.xml
+Sitemap: https://shcool123.co.kr/sitemap-schools.xml

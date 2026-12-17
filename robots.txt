@@ -21,3 +21,4 @@ Sitemap: https://shcool123.co.kr/sitemap-schools-jeonnam.xml
 Sitemap: https://shcool123.co.kr/sitemap-schools-jeonbuk.xml
 Sitemap: https://shcool123.co.kr/sitemap-schools-gangwon.xml
 Sitemap: https://shcool123.co.kr/sitemap-schools-jeju.xml
+#DaumWebMasterTool:12b593f03dd9fe8f0e760b8fc8f3fa48b9e1589dde74cc68050c0b0de1205840:NL+/hHI9BCi+CkEzk7qTug==
